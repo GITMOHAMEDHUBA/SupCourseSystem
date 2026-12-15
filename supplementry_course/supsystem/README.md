@@ -18,7 +18,7 @@ registration_api/
 ```
 
 ## Requirements
-Python 3.10+, MySQL 8.0.16+, Oracle XE 21c or Oracle Free 23ai.
+Python 3.10+, MySQL 8.0.16+, Oracle 19c 
 
 ## 1. Create the databases
 Each folder has numbered scripts. The default passwords in them are placeholders (`ChangeMe_...`): change them, and use the same values in `.env`.
@@ -81,5 +81,3 @@ All data is demo data. Do not load real student data into a public copy.
 - "Failed to fetch" in the browser: CORS, see step 3.
 - Run `python check_db.py` first whenever something fails.
 
-## Security notes
-Login is only ID plus birth date, which is fine for a demo but weak for real use. Before exposing this on the internet, add rate limiting, HTTPS and a stronger login. Never commit `.env`.
